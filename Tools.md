@@ -1,4 +1,4 @@
-**Voting Platform** (Voting, Overview)
+**Voting Platform**
 
 TBD
 
