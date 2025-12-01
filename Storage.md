@@ -1,1 +1,1 @@
-On device and on chain, both possable. With data privacy mechanisms.
+On device and on services (networks), both possable.
