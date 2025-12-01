@@ -1,3 +1,3 @@
-- Appstore; global
-- Data; own; Privacy
+- [[Appstore]]
+- [[Data Privacy]]
 - OS; Integration
