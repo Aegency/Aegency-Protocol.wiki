@@ -1,0 +1,2 @@
+- Basic daily contingent
+- More Use of the Network via Tokens (Earned though "Proof of Benefit")
