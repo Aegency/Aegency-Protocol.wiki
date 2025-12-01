@@ -4,4 +4,4 @@ Automatic conversion from user-currency to services-currency to pay for the serv
 
 ## User
 
-Every possability.
+Every possability. (Fiat, Tokens, Tokens from other Networks (conversion))
