@@ -1,13 +1,17 @@
+Of other networks that are used. AND in the future the own token for incentivizing a developement of the whole aegency layer in open source web3 fashion.
+
 ## Amount
 
 Can be 0 to X (see 'Creation' and 'Deletion'). 
 
-(Daily free contingent for a person is always there. Which shall grow to an amount which is enough for regular daily activities, and for even more the better the network gets).
-
 ## Creation
 
-Through "[[Proof of Benefit]]" (PoB)
+Own token: Through "[[Proof of Benefit]]" (PoB).
+
+Other Tokens: They have their own conditions to earn their tokens.
 
 ## Deletion
 
-By using the network.
+Own token: By using the network.
+
+Other tokens: They have their own conditions to handle their tokens.
