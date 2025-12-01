@@ -1,6 +1,6 @@
 ## Safety
 
-Safety from company AI doom scenarios, because a worldwide AI network in state cooperation has more ressources, and with that also more intelligence, to create a safe ground so to speak, so that it cannot be beaten by overall lower ressource networks.
+Safety from company AI doom scenarios, because a worldwide AI network in cooperation with nations has more ressources, and with that also more intelligence, to create a safe ground so to speak, so that it cannot be beaten by overall lower ressource networks.
 
 ## [[Token]]s 
 
