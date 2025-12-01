@@ -6,12 +6,8 @@ So the Amount of available Tokens can be 0 to X. (Daily free contingent for a pe
 
 ## Creation
 
-Through "Proof o Benefit" (PoB)
+Through "[[Proof o Benefit]]" (PoB)
 
-## Proof of Benefit
+## Deletion
 
-- Improvement of the system
-- Service at the system
-- Hardware for the System.
-
-.. 
+By using the network.
