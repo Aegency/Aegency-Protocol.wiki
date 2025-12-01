@@ -4,7 +4,7 @@ Safety from company AI doom scenarios, because a worldwide AI network in state c
 
 ## Tokens 
 
-Because: Tokens are usable for extra usage of the network or can be selled to others who want to use the network more)
+Because: Tokens are usable for extra usage of the network, or can be soled to others who want to use the network more.
 
 Earned through Proof-of-Benefit. [[Token]]
 
