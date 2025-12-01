@@ -1,0 +1,3 @@
+- Appstore; global
+- Data; own; Privacy
+- OS; Integration
