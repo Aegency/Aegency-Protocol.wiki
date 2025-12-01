@@ -3,4 +3,4 @@ TBD
 ## Build
 
 - Nations
-- University
+- Universities
