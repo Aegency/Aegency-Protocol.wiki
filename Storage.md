@@ -1,1 +1,1 @@
-On device and on services (networks), both possable.
+On device and on services (networks), both options shall be there.
