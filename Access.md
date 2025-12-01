@@ -1,4 +1,4 @@
-Longterm: When the own token is established to incentivize the developemnt of the layer over to a network.
+Longterm: When the own token is established to incentivize the developemnt of the 'layer' architecture that Aegency will be in the beginning over to a full 'network'.
 
 ## Basic daily contingent (longterm)
 
