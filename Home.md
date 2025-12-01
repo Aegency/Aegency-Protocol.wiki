@@ -2,6 +2,6 @@ Welcome to the Aegency wiki!
 
 ## Navigation
 
-On the right you have a List of pages.
+On the right is a list of pages.
 
-Pages are filterable by the search field.
+Pages in the navigation on the right can be filtered by input into the search field.
