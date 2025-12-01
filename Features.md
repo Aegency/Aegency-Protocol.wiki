@@ -1,3 +1,2 @@
-- [[Appstore]]
 - [[Data Privacy]]
 - OS; Integration (longterm) (before that: [[Interface]])
