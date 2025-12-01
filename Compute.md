@@ -1,1 +1,1 @@
-Agent on device, calculations on chains. (Orchestratzed ([[Orchestration]] by Aegency).
+Agent on device, calculations on chains. (Orchestratzed ([[Orchestration]]) by Aegency).
