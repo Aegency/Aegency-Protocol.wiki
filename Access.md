@@ -1,2 +1,2 @@
-- Basic daily contingent
-- More Use of the Network via Tokens (Earned though "Proof of Benefit")
+- Basic daily contingent for network-usage per person.
+- More use of the network via tokens (Earned though "Proof of Benefit").
