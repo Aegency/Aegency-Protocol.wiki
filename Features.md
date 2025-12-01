@@ -1,3 +1,3 @@
 - [[Appstore]]
 - [[Data Privacy]]
-- OS; Integration [[Interface]]
+- OS; Integration ([[Interface]])
