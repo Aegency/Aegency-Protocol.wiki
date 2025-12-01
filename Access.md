@@ -1,5 +1,7 @@
 ## Basic daily contingent 
 
+Longterm, when the own token is established to incentivize the developemnt of the layer over to a network.
+
 For network-usage. 
 
 Each person has a non transferable daily contingent. (TBD: Adding left over contongent to the next day.)
