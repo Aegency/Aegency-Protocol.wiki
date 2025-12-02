@@ -1,6 +1,6 @@
 ## Comfort
 
-Making the whole web3 usable with one protocoll.
+Making the whole web3 usable with one protocol.
 
 ## Safety
 
