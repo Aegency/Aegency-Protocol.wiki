@@ -10,4 +10,6 @@ Safety from company-AI-doom-scenarios, because a worldwide AI network in coopera
 
 (future)
 
+Are usable for usage of web3, can be soled to others who want to use web3 more.
+
 Earned through [[Proof of Benefit]].
