@@ -1,4 +1,6 @@
-Of other networks that are used. AND in the future the own token for incentivizing a developement of the whole aegency layer in open source web3 fashion.
+Of other networks that are used. 
+
+In the future: Also a token as incentive for the maintenece of the Aegency-Layer.
 
 ## Amount
 
