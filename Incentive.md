@@ -8,6 +8,6 @@ Safety from company-AI-doom-scenarios, because a worldwide AI network in coopera
 
 ## [[Token]]s 
 
-Because: Tokens are usable for extra usage of the network, or can be soled to others who want to use the network more.
+(future)
 
 Earned through [[Proof of Benefit]].
