@@ -1,2 +1,2 @@
+- Execution: On [[node]]s
 - [[Orchestration]]: Agent on device
-- Execution: On [node]]s
