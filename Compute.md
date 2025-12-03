@@ -1,2 +1,2 @@
-- Agent: on device
-- Calculation: on chain(s) (execution-[[node]]). (Orchestratzed ([[Orchestration]]) by Aegency).
+- [[Orchestration]]: Agent on device
+- Execution: On [node]]s
