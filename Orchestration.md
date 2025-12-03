@@ -1,2 +1,1 @@
-- For assignments and its parts of the agent.
-- The execution of an assignment of the agent. ([[Compute]], Data, [[Storage]])
+- Of assignments: Client agent.
