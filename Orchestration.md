@@ -1,3 +1,2 @@
 - For assignments and its parts of the agent.
 - The execution of an assignment of the agent. ([[Compute]], Data, [[Storage]])
-- Agents with each other (longterm vision, have agents on the network (on own serverspace) that can connect for assignments and exchange)
