@@ -1,1 +1,1 @@
-Lies at the agent (Edge-Side) to compoply if wnated, is not enforced.
+Resposnability lies at with the agent (Edge-Side).
