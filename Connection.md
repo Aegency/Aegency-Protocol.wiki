@@ -1,30 +1,42 @@
-## Exchange
-- HTTP/HTTPS (Web-Communikation)
-- TCP/IP (Basis)
-- WebSocket (Realtime-Communication)
-
 ## Discovery
 - DHT (Discovery)
 - DNS (Discovery)
 
-## Node Registration
+## Discovery Protocol
 
-## Registry-Integration
-1. **Service-Registrierung**:
-   ```json
-   {
-     "service_name": "execution-node-1",
-     "service_type": "execution",
-     "endpoint": "wss://node1.aegency.net/ws",
-     "capabilities": ["python", "docker", "gpu"],
-     "metadata": {
-       "location": "EU",
-       "performance_metrics": {},
-       "availability": 0.95
-   }
-   ```
+## Discovery Query Mechanism
+```json
+{
+  "query": {
+    "service_type": "execution",
+    "required_capabilities": ["python", "gpu"],
+    "location_preference": "EU",
+    "max_latency_ms": 100,
+    "min_uptime": 0.99
+  },
+  "sort_by": ["latency", "reputation_score"],
+  "limit": 10
+}
+```
 
-2. **Health-Check-Protokoll**:
-   - Every 30s a Status-Update
-   - Last-Metrics-Reporting
-   - Resource-Utilization
+## Discovery Response Format
+```json
+{
+  "services": [
+    {
+      "service_id": "uuid",
+      "score": 0.95,
+      "matching_criteria": {
+        "latency_ms": 45,
+        "uptime": 0.998,
+        "gdpr_compliant": true
+      }
+    }
+  ]
+}
+```
+
+## Exchange Protovol
+- HTTP/HTTPS (Web-Communikation)
+- TCP/IP (Basis)
+- WebSocket (Realtime-Communication)

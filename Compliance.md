@@ -1,1 +1,1 @@
-Resposnability lies at with the agent (Edge-Side).
+Resposnability lies with the agent (Edge-Side).

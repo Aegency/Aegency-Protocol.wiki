@@ -1,4 +1,4 @@
-## Format
+## Message Format
 ```json
 {
   "header": {

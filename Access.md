@@ -1,2 +1,2 @@
 - Gateway-[[Node]]
-- UI (App) with Aegency-Stack-Protocol
+- [[Interface]] (App) with Aegency-Stack-Protocol
