@@ -1,2 +1,4 @@
 - [[Data Privacy]]
 - OS; Integration (longterm) (before that: [[Interface]])
+- [[Communication-Protocoll]] freedom
+    - Immediate usage of all web3 and even Web2 ressources which are already available.
